@@ -1,6 +1,6 @@
-# SSMConnect
+# SSMConnect (AWS SSMConnect)
 
-> SSMConnect is a free, open-source app for Windows and Linux that connects you to AWS servers over AWS Systems Manager (SSM) Session Manager with inbound port 22 closed. It finds EC2 servers, opens one tunnel per server and sets up PuTTY, WinSCP, MobaXterm and Remote Desktop. An additional feature copies files between two servers with two panes and a Copy button.
+> SSMConnect (also searched as AWS SSMConnect or AWS SSM Connect) is a free, open-source desktop tool for Windows and Linux—hosted at https://github.com/poonchezhian/ssmconnect—that connects you to AWS servers over AWS Systems Manager (SSM) Session Manager with inbound port 22 closed. It finds EC2 servers, opens one tunnel per server and sets up PuTTY, WinSCP, MobaXterm and Remote Desktop. An additional feature copies files between two servers with two panes and a Copy button. (Desktop developer software under Apache-2.0; not a mobile or school app.)
 
 For the full list of pages in Markdown, see https://poonchezhian.github.io/sitemap.md.
 
